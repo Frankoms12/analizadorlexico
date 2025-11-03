@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Modelos Léxicos</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <h1>🔬 Generador de Modelos Léxicos ($L(L|N)^*$)</h1>
+            <p>Introduce la expresión regular para generar dinámicamente el **Árbol Sintáctico** y la estructura del **AFND de Thompson**.</p>
+        </header>
+
+        <section class="analysis-section">
+            <label for="regex-input">Expresión a Analizar:</label>
+            <div class="input-group">
+                <input type="text" id="regex-input" value="L(L|N)*" placeholder="Escribe tu expresión regular aquí">
+                <button id="generate-button">Generar Modelos</button>
+            </div>
+        </section>
+
+        <section class="models-section">
+            <h2>2. 🏗️ Modelos Generados</h2>
+            <div id="output-message" class="models-output">
+                <p>Presiona "Generar Modelos" para ver el Árbol y el AFND de Thompson.</p>
+            </div>
+            
+            <h3 style="color: #007bff; margin-top: 15px;">2. Árbol Sintáctico (Visual SVG)</h3>
+            <div id="arbol-visual-output" class="visual-output">
+            </div>
+
+            <h3 style="color: #007bff; margin-top: 15px;">3. AFND de Thompson (Visual SVG)</h3>
+            <div id="afnd-visual-output" class="visual-output">
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

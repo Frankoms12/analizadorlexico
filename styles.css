@@ -1,0 +1,111 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6; 
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #ffffff; 
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px; 
+}
+
+/* --- Estilos de Interfaz --- */
+
+.header h1 { color: #007bff; }
+.input-group { display: flex; gap: 10px; }
+#regex-input { flex-grow: 1; padding: 12px; border: 2px solid #ccc; border-radius: 6px; font-size: 1em; }
+#generate-button { background-color: #28a745; color: white; padding: 12px 25px; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; }
+#generate-button:hover { background-color: #218838; }
+
+/* --- Área de Resultados --- */
+
+.models-output {
+    background-color: #212529; 
+    color: #f8fff8;
+    min-height: 50px; 
+    padding: 20px;
+    border-radius: 6px;
+    white-space: pre-wrap; 
+}
+
+/* --- Estilos para SVG --- */
+
+.visual-output {
+    background-color: white; /* Fondo blanco para los gráficos */
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 20px;
+    min-height: 300px; /* Altura mínima para los gráficos */
+}
+
+svg {
+    width: 100%;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+/* Estilos de Nodos (Árbol y AFND) */
+.node-circle {
+    fill: white;
+    stroke: black;
+    stroke-width: 2;
+}
+
+.node-text {
+    fill: black;
+    font-size: 14px;
+    text-anchor: middle;
+    dominant-baseline: central;
+}
+
+/* AFND Específico */
+.afnd-start-node { fill: lightblue; }
+.afnd-final-node {
+    stroke-dasharray: 0; /* Desactiva líneas discontinuas */
+    stroke-width: 3;
+}
+.afnd-final-node-inner { 
+    fill: white;
+    stroke: black;
+    stroke-width: 1.5;
+}
+
+/* Transiciones (Líneas y Flechas) */
+.edge-line {
+    stroke: black;
+    stroke-width: 1.5;
+    fill: none;
+    marker-end: url(#arrowhead); /* Enlaza a la definición de la punta de flecha */
+}
+
+.edge-label {
+    fill: black;
+    font-size: 12px;
+    text-anchor: middle;
+}
+
+/* Regiones de Thompson (N(s) y N(t) para Operador de Unión) */
+.afnd-region-s {
+    fill: #f0c0c0; /* Rojo claro */
+    stroke: #d00000;
+    stroke-width: 1;
+    opacity: 0.7;
+}
+
+.afnd-region-t {
+    fill: #c0f0c0; /* Verde claro */
+    stroke: #00d000;
+    stroke-width: 1;
+    opacity: 0.7;
+}
